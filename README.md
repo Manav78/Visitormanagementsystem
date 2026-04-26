@@ -33,4 +33,4 @@ A robust, web-based solution designed to streamline the guest check-in process, 
 ### Installation & Setup
 1. **Clone the Repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/Visitormanagementsystem.git](https://github.com/YOUR_USERNAME/Visitormanagementsystem.git)
+   git clone [https://github.com/Manav78/Visitormanagementsystem.git](https://github.com/Manav78/Visitormanagementsystem.git)
